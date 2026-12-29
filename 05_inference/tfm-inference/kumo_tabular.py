@@ -1,5 +1,5 @@
 # ---
-# cmd: ["modal", "run", "05_inference/predictive-ai/kumo_tabular.py"]
+# cmd: ["modal", "run", "05_inference/tfm-inference/kumo_tabular.py"]
 # ---
 
 # # Serve Kumo Tabular for classification and regression
@@ -179,7 +179,7 @@ class KumoTabular:
 # predictions use the same synthetic weather observations as context.
 #
 # ```bash
-# modal run 05_inference/predictive-ai/kumo_tabular.py
+# modal run 05_inference/tfm-inference/kumo_tabular.py
 # ```
 
 
@@ -216,7 +216,7 @@ def main():
 # `MODAL_PROXY_TOKEN_ID` and `MODAL_PROXY_TOKEN_SECRET` to its credentials.
 #
 # ```bash
-# modal deploy 05_inference/predictive-ai/kumo_tabular.py
+# modal deploy 05_inference/tfm-inference/kumo_tabular.py
 # export KUMO_URL="https://<your-endpoint>.modal.run"
 # curl --fail-with-body "$KUMO_URL" \
 #   -H "Modal-Key: $MODAL_PROXY_TOKEN_ID" \
